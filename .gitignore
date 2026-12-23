@@ -4,3 +4,7 @@ checkpoint*/
 .ipynb_checkpoints/
 pics/
 *.egg-info/
+.venv/
+.pytest_cache/
+artifacts/
+.DS_Store

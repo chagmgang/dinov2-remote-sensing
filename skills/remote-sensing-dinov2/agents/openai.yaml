@@ -1,0 +1,4 @@
+interface:
+  display_name: "Remote Sensing DINOv2"
+  short_description: "Image retrieval, scene evaluation, and patch matching"
+  default_prompt: "Use $remote-sensing-dinov2 to search similar aerial images, evaluate scene classification, or match two images."

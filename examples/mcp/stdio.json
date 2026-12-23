@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "dinov2-remote-sensing": {
+      "command": "/absolute/path/to/dinov2-remote-sensing/.venv/bin/dinov2-rs-mcp",
+      "args": ["--device", "auto"],
+      "env": {
+        "DINOV2_RS_MODEL": "KevinCha/dinov2-vit-small-remote-sensing",
+        "DINOV2_RS_BACKBONE": "student"
+      }
+    }
+  }
+}

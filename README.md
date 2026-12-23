@@ -6,6 +6,20 @@
 [[`arXiv #2`]](https://arxiv.org/abs/2309.16588)
 [[`Github`]](https://github.com/facebookresearch/dinov2)
 
+## Inference CLI, MCP, and Agent Skill
+
+Image retrieval, frozen-feature scene classification evaluation, and patch matching
+are available through a shared Python API, a JSON CLI, and five MCP tools.
+See [the setup and usage guide](docs/inference_mcp.md),
+[MCP connection example](examples/mcp/stdio.json), and
+[agent skill](skills/remote-sensing-dinov2/SKILL.md).
+
+```bash
+python -m pip install -e '.[mcp]'
+dinov2-rs status
+dinov2-rs-mcp
+```
+
 ---
 ## Training
 
